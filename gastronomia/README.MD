@@ -1,0 +1,3 @@
+GuiaGastronomica/
+├── gastronomia/
+└── README.md
